@@ -1,0 +1,5 @@
+{
+  "name": "MyCryptoBot - Professional Crypto Trading Terminal",
+  "description": "A high-performance trading platform similar to 3Commas, featuring Signal, DCA, and Grid bots with Binance and Hyperliquid integration, including a full Admin dashboard and referral system.",
+  "requestFramePermissions": []
+}
